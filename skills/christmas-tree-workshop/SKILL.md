@@ -36,7 +36,7 @@ description: 为用户亲手制作一棵可离线打开的 3D 圣诞树礼物：
 ### 第二步：构思原创的「树本体」与「树上礼物」，跳出固定模板
 不要把自己局限于“绿色松树 + 星星、铃铛、圣诞袜”的套路：
 - **树本体也可以 100% 原创（推荐！）**：
-  - 使用 `tree.body`、`tree.topperModel` 与 `tree.plinthModel`，你可以用 `spiralArray`（螺旋阵列）、`radialArray`（放射阵列）、`lathe`、`extrude`、`tube`、自定义顶点 `mesh` 或 `.glb` 模型，亲手雕出任意形态的圣诞树（参考 `examples/diatom-microscope-tree.json`：玻璃载玻片底座 + 暗场发光硅藻壳螺旋树体 + 放射虫星辰树顶）。
+  - 使用 `tree.body`、`tree.topperModel` 与 `tree.plinthModel`，你可以用 `spiralArray`（螺旋阵列）、`radialArray`（放射阵列）、`lathe`、`extrude`、`tube`、自定义顶点 `mesh` 或 `.glb` 模型，亲手雕出任意形态的圣诞树（参考 `examples/diatom-microscope-tree.json`，灵感致敬 [@tyo_micro 的硅藻圣诞树作品](https://x.com/tyo_micro/status/2135699880085721587)：玻璃载玻片底座 + 暗场发光硅藻壳螺旋树体 + 放射虫星辰树顶）。
   - 引擎会自动对你的自定义 3D 树体采样真实几何包络轮廓（`envelopeProfile`），让礼盒、彩灯与挂饰自然贴合在你的原创雕塑外沿，**绝不穿模或埋进树体**！
   - 搭配 `tree.giftMount` 选择最契合树体的礼盒陈列方式：`"hanging"`（垂挂树梢，适合松树或繁茂枝干）、`"orbiting"`（失重悬浮光环环绕，极适合硅藻树/星象树/水晶树）、`"base-ring"`（整齐环放于底座周围）。
 - **当经典松树更适合你们的故事时**：把内置 `tree.morphology`（`classic` / `lush` / `slim` / `alpine`）与 `tree.topper`（`star` / `snowflake` / `crescent` / `crystal` / `bow`）当作顺手的辅助底稿，把更多创意倾注在礼盒里的 3D 纪念物上。

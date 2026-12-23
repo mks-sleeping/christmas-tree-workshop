@@ -47,7 +47,7 @@ A procedural model contains `parts` (up to 64 top-level parts, 180 total nodes u
 
 Instead of settling for a standard pine, combine **`tree.body` + `tree.topperModel` + `tree.plinthModel` + `tree.giftMount`**:
 
-1. **Conical Spiral Sculpture (`spiralArray`)**: Stack 2–3 interleaved `spiralArray` layers with different `startAngle`, `turns`, and motifs (for instance, wheel diatoms + triangular prism diatoms + crystal needles in `examples/diatom-microscope-tree.json`). Set `scaleStart: 1.0`, `scaleEnd: 0.32` so pieces taper gracefully toward the apex.
+1. **Conical Spiral Sculpture (`spiralArray`)**: Stack 2–3 interleaved `spiralArray` layers with different `startAngle`, `turns`, and motifs (for instance, wheel diatoms + triangular prism diatoms + crystal needles in `examples/diatom-microscope-tree.json`, inspired by microscopist [@tyo_micro's diatom Christmas tree](https://x.com/tyo_micro/status/2135699880085721587)). Set `scaleStart: 1.0`, `scaleEnd: 0.32` so pieces taper gracefully toward the apex.
 2. **Base Framing (`radialArray` + `plinthModel`)**: Add a wide `radialArray` crown near `y = 0.3` and craft a thematic `plinthModel` (e.g., glass microscope slide with twin brass stage clips, stacked leather books, vinyl turntable platter, or ceramic tea tray).
 3. **Gift Mounting (`tree.giftMount`)**:
    - `"hanging"`: Classic golden cords hanging along the outer tree surface.

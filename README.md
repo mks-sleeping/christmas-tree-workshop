@@ -72,7 +72,7 @@ npm run craft -- examples/fireside-cottage.json --scene nordic-night --out work/
 
 公开虚构示例位于 `examples/`（不含任何真实私人聊天或个人隐私）：
 
-- [examples/diatom-microscope-tree.json](examples/diatom-microscope-tree.json)：**旗舰原创树体示例**——暗场显微镜下的硅藻圣诞树！玻璃载玻片+黄铜压片夹底座、三层螺旋发光硅藻壳树体（*Arachnoidiscus* 轮盘、*Triceratium* 三角棱镜、*Navicula* 硅质针）、8 芒放射虫星辰树顶、光环环绕礼盒（`giftMount: "orbiting"`）以及 4 件原创显微世界 3D 礼物。
+- [examples/diatom-microscope-tree.json](examples/diatom-microscope-tree.json)：**旗舰原创树体示例**——暗场显微镜下的硅藻圣诞树（灵感致敬显微摄影师 [@tyo_micro（このすこーぷ）的硅藻圣诞树作品](https://x.com/tyo_micro/status/2135699880085721587)）！包含玻璃载玻片+黄铜压片夹底座、三层螺旋发光硅藻壳树体（*Arachnoidiscus* 轮盘、*Triceratium* 三角棱镜、*Navicula* 硅质针）、立体放射虫星辰树顶、光环环绕礼盒（`giftMount: "orbiting"`）以及 4 件原创显微世界 3D 礼物。
 - [examples/starlight-atelier.json](examples/starlight-atelier.json)：星穹天文台场景，包含顶点网格千纸鹤、黄铜望远镜、翻开的故事书、玻璃罩冬日微景、黑胶唱机。
 - [examples/fireside-cottage.json](examples/fireside-cottage.json)：壁炉木屋英文示例，包含旋转体瓷茶壶、黄铜风暴灯、木质小火车、星光指南针。
 - [examples/glb-showcase.json](examples/glb-showcase.json)：初雪晨光场景，演示本地 `.glb`（`examples/assets/crystal-prism.glb`）与程序化模型混排。
@@ -121,4 +121,6 @@ npm run audit:licenses     # 审计全部第三方依赖许可证及 NOTICE 完�
 
 - **运行时依赖**：[Three.js](https://github.com/mrdoob/three.js)（MIT License），含 `GLTFLoader`、`GLTFExporter` 与 `RoomEnvironment`。
 - **开发与打包依赖**：`vite`、`vite-plugin-singlefile`、`esbuild`、`ajv`、`ajv-formats`、`fflate`（MIT）；`typescript`（Apache-2.0）。
-- **灵感致谢**：致敬 [Cookie Tin](https://github.com/3lmglow/cookie-tin)（MIT License）的开源礼物工坊理念与离线独立发行包工程实践。
+- **灵感致谢**：
+  - 致敬 [Cookie Tin](https://github.com/3lmglow/cookie-tin)（MIT License）的开源礼物工坊理念与离线独立发行包工程实践。
+  - 致敬显微摄影师 [@tyo_micro（このすこーぷ）的硅藻圣诞树作品](https://x.com/tyo_micro/status/2135699880085721587)，为本项目「树本体完全原创建模」的设计方向与 `examples/diatom-microscope-tree.json` 旗舰示例提供了核心灵感。
